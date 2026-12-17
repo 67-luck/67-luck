@@ -2,6 +2,7 @@
 
 <p><em>
   我是王浩，开发编程助手和 MCP 工具。<img src="https://raw.githubusercontent.com/ddroid/ddroid/74f5daee98fd98e4eec27df66a6011f411150d83/Assets/9.gif" width="30" alt=""><br>
+  <a href="https://tidepoint.luck67.live/"><strong>Tidepoint</strong></a> 是我开发的个人 AI 工作台，把待办、对话和任务进度放在一起。<br>
   我在<a href="https://blog-flame-iota-33.vercel.app/">博客</a>里做了个能总结语雀文章的 AI 助手。<img src="https://raw.githubusercontent.com/ddroid/ddroid/74f5daee98fd98e4eec27df66a6011f411150d83/Assets/11.gif" width="30" alt=""><br>
   开源贡献 · <a href="https://github.com/PrefectHQ/fastmcp">FastMCP</a>、<a href="https://github.com/bytedance/deer-flow">DeerFlow</a> 和 <a href="https://github.com/openclaw/openclaw">OpenClaw</a>。<img src="https://raw.githubusercontent.com/ddroid/ddroid/74f5daee98fd98e4eec27df66a6011f411150d83/Assets/8.gif" width="30" alt="">
 </em></p>
@@ -22,7 +23,7 @@ const luck = {
 };
 ```
 
-[Blog 源码](https://github.com/67-luck/Blog) · [my-web](https://github.com/67-luck/my-web) · [Folio](https://github.com/67-luck/folio) <sub>（[Fork](https://github.com/helsome/folio)）</sub>
+[Tidepoint](https://tidepoint.luck67.live/) · [Blog 源码](https://github.com/67-luck/Blog) · [my-web](https://github.com/67-luck/my-web) · [Folio](https://github.com/67-luck/folio) <sub>（[Fork](https://github.com/helsome/folio)）</sub>
 
 ### Selected merged PRs <img src="https://raw.githubusercontent.com/ddroid/ddroid/74f5daee98fd98e4eec27df66a6011f411150d83/Assets/5.gif" width="42" alt="">
 
