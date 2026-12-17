@@ -1,8 +1,8 @@
 <h2>Hi there, I'm Luck <img src="https://raw.githubusercontent.com/ddroid/ddroid/74f5daee98fd98e4eec27df66a6011f411150d83/Assets/7.gif" width="50" alt=""></h2>
 
 <p><em>
-  我是王浩，开发编程助手和 MCP 工具。<img src="https://raw.githubusercontent.com/ddroid/ddroid/74f5daee98fd98e4eec27df66a6011f411150d83/Assets/9.gif" width="30" alt=""><br>
-  <a href="https://tidepoint.luck67.live/"><strong>Tidepoint</strong></a> 是我开发的个人 AI 工作台，把待办、对话和任务进度放在一起。<br>
+  我是王浩，专注全栈开发和Agent开发，开发编程助手和 MCP 工具。<img src="https://raw.githubusercontent.com/ddroid/ddroid/74f5daee98fd98e4eec27df66a6011f411150d83/Assets/9.gif" width="30" alt=""><br>
+  <a href="https://tidepoint.luck67.live/"><strong>Tidepoint</strong></a> 是我开发的个人 AI 工作台，参考Person Agent技术架，把待办、对话和任务进度放在一起。<br>
   我在<a href="https://blog-flame-iota-33.vercel.app/">博客</a>里做了个能总结语雀文章的 AI 助手。<img src="https://raw.githubusercontent.com/ddroid/ddroid/74f5daee98fd98e4eec27df66a6011f411150d83/Assets/11.gif" width="30" alt=""><br>
   开源贡献 · <a href="https://github.com/PrefectHQ/fastmcp">FastMCP</a>、<a href="https://github.com/bytedance/deer-flow">DeerFlow</a> 和 <a href="https://github.com/openclaw/openclaw">OpenClaw</a>。<img src="https://raw.githubusercontent.com/ddroid/ddroid/74f5daee98fd98e4eec27df66a6011f411150d83/Assets/8.gif" width="30" alt="">
 </em></p>
